@@ -1,0 +1,1 @@
+<div id="toast-root" class="fixed top-4 right-4 space-y-2 z-50"></div>
