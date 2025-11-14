@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .font-heading { font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Inter', 'Open Sans', sans-serif; }
+  .font-body { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Open Sans', 'Roboto', sans-serif; }
+
+  .text-brand-text { color: #374151; }
+  .bg-brand-white { background-color: #FFFFFF; }
+  .bg-brand-bg { background-color: #F3F4F6; }
+  .bg-brand-primary { background-color: #1E3A8A; }
+}
+
+@layer components {
+  .btn-primary { @apply inline-flex items-center px-4 py-2 rounded-lg text-white bg-brand-primary hover:bg-blue-900; }
+  .btn-secondary { @apply inline-flex items-center px-4 py-2 rounded-lg bg-white border border-gray-300 text-brand-text hover:bg-gray-50; }
+  .card { @apply bg-white rounded-lg shadow-sm p-4; }
+
+  /* Checkbox dengan warna brand */
+  .checkbox-primary { @apply h-5 w-5 rounded border-gray-300 text-brand-primary focus:ring-2 focus:ring-brand-primary; }
+
+  /* Badge lembut untuk info tambahan */
+  .badge-soft { @apply inline-flex items-center px-2 py-1 rounded-full text-xs bg-gray-100 text-gray-700; }
+
+  /* Input teks/select/textarea dengan ring/border warna brand */
+  .input-primary { @apply w-full px-3 py-2 rounded-lg border border-gray-300 text-brand-text placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary; }
+  .select-primary { @apply w-full px-3 py-2 rounded-lg border border-gray-300 text-brand-text bg-white focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary; }
+  .textarea-primary { @apply w-full px-3 py-2 rounded-lg border border-gray-300 text-brand-text placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary; }
+
+  /* Input file dengan tombol kiri “Pilih File” */
+  .file-input-primary {
+    @apply w-full rounded-lg border border-gray-300 text-brand-text focus:outline-none focus:ring-2 focus:ring-brand-primary focus:border-brand-primary;
+    @apply file:mr-4 file:py-2 file:px-4 file:rounded-l-lg file:border-0 file:bg-brand-primary file:text-white hover:file:bg-blue-900;
+  }
+
+  /* Tabs (pill) */
+  .tab-pill { @apply px-4 py-1 rounded-full text-sm text-gray-600 hover:text-brand-primary; }
+  .tab-pill-active { @apply px-4 py-1 rounded-full text-sm bg-brand-primary text-white; }
+
+  /* Search card */
+  .search-card { @apply bg-white rounded-2xl shadow-lg p-3 md:p-4 grid grid-cols-1 md:grid-cols-4 items-center gap-3; }
+  .search-item { @apply bg-white rounded-xl px-3 py-2; }
+  .search-label { @apply text-xs text-gray-500 mb-1; }
+  .search-input { @apply w-full border border-gray-200 rounded-lg px-3 py-2 text-brand-text placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-primary; }
+  .search-action { @apply flex items-center justify-end md:justify-center; }
+  .icon-button { @apply inline-flex items-center justify-center h-10 w-10 rounded-lg bg-brand-primary text-white hover:bg-blue-900; }
+}
